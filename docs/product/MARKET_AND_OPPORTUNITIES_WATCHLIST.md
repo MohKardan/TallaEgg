@@ -65,7 +65,7 @@ The full 90-competitor baseline across 10 categories is documented in [`docs/bus
 | **Daric (داریک)** | "Smart precious metals warehouse", Ministry of Industry (MIMT) sandbox, custodial storage at Bank Kargoshaei, ~0.5% base fee, Central Bank Nazer | Sandbox graduation, silver/other metals expansion |
 | **Technogold (تکنوگلد)** (`https://technogold.gold/`) | 24/7 online molten gold trading, tiered fee structure by user level | App UX updates, tiered pricing changes |
 | **WallGold (وال‌گلد)** | Online molten gold trading platform | Pricing, liquidity, marketing |
-| **Other Domestic Players & Tech Providers** | Milli (میلی), Talaeen (طلاین), Goldika (گلدیکا), Zarinex/Zarminex, Hamrah Gold, DigiGold, Bank Mellat/Refah gold apps, Gold ETFs (Agah, Mofid), Goldefi (`https://goldefi.ir`), Goldab (`https://goldab.ir/`), AramGold (`https://aramgold.ir/`), ZarPlus (`https://zar.plus/`), TalaMoein (`https://www.talamoein.com/`), VeysiGold (`https://veysigold.ir/`), ParsianSoftGroup (`https://parsiansoftgroup.com/`) | Consolidation, bank-backed entrants, ETF inflows, software/infra providers |
+| **Other Domestic Players & Tech Providers** | Milli (میلی), Talaeen (طلاین), Goldika (گلدیکا), Zarinex/Zarminex, Hamrah Gold, DigiGold, Bank Mellat/Refah gold apps, Gold ETFs (Agah, Mofid), Goldefi (`https://goldefi.ir`), Goldab (`https://goldab.ir/`), AramGold (`https://aramgold.ir/`), ZarPlus (`https://zar.plus/`), TalaMoein (`https://www.talamoein.com/`), VeysiGold (`https://veysigold.ir/`), Zarwan (`https://zarwan.ir/`), ParsianSoftGroup (`https://parsiansoftgroup.com/`) | Consolidation, bank-backed entrants, ETF inflows, software/infra providers |
 
 ### 2.2 Key Market & Regulatory Signals to Track
 
