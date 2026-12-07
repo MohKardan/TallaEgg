@@ -107,6 +107,11 @@ given so you can apply it where the wording does not quite reach.
   local-only state, undocumented manual setup, or untracked dependencies. If a developer's machine is
   lost, another machine must be able to clone the repo, follow the documented setup, and continue work
   without friction.
+- **Confidential data lives in a shared private store, not on one machine.** Secrets, API keys, bot
+  tokens, partner details, and other sensitive data that cannot be published in this public
+  repository must not exist only on a developer's local disk. Store them in an access-controlled
+  shared location (such as a private repository, shared Google Drive, or secret manager) and
+  document where to fetch them in setup guides using \*.example.*\ templates in git.
 
 **Language, privacy, secrets**
 
