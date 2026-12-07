@@ -99,6 +99,15 @@ given so you can apply it where the wording does not quite reach.
 - **Run it before you claim it.** A finding, a fix or a status read from the shape of the code is a
   guess. Build, test or query, and say which claims you executed and which you only read.
 
+**Portability and reproducibility**
+
+- **No dependency on any developer's local machine.** Everything needed to build, configure, test,
+  run and deploy the project must live in the repository (or in documented setup scripts and
+  \*.example.*\ templates) with relative paths and reproducible steps—never machine-specific paths,
+  local-only state, undocumented manual setup, or untracked dependencies. If a developer's machine is
+  lost, another machine must be able to clone the repo, follow the documented setup, and continue work
+  without friction.
+
 **Language, privacy, secrets**
 
 - **English** for code comments, commit messages, documentation, issues and PRs. **Persian** for what
