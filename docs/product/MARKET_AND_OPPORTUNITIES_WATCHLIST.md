@@ -50,6 +50,12 @@ These programs accept direct applications without a VC/accelerator referral, tho
 - `mnfst/awesome-free-llm-apis`
 - `ClawLabsAI/free-ai-models`
 
+### 1.4 Startup Ecosystems, Accelerators & VC Resources to Monitor
+
+- **Andreessen Horowitz (a16z):** `https://a16z.com/` — Market theses, fintech/RWA trends, and founder programs.
+- **Y Combinator (YC):** `https://www.ycombinator.com/` — Startup School, Request for Startups (RFS), batch trends, and accelerator deals.
+- **The Residency:** `https://www.livetheresidency.com/` — Founder residency, builder community, and early-stage opportunities.
+
 ---
 
 ## 2. Competitors & Market Watchlist
