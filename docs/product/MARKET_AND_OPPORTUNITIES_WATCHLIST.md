@@ -56,6 +56,10 @@ These programs accept direct applications without a VC/accelerator referral, tho
 - **Y Combinator (YC):** `https://www.ycombinator.com/` — Startup School, Request for Startups (RFS), batch trends, and accelerator deals.
 - **The Residency:** `https://www.livetheresidency.com/` — Founder residency, builder community, and early-stage opportunities.
 
+### 1.5 Deal & Offer Channels
+
+- **Tools Deals Hub (Telegram):** `https://t.me/toolsdealshub` — SaaS, AI, and developer tool deals/offers.
+
 ---
 
 ## 2. Competitors & Market Watchlist
